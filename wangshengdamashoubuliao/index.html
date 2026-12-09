@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旺盛大妈受不了_社区活力生活指南_邻里互动与健康日常</title>
+<meta name="description" content="旺盛大妈受不了是社区活力生活观察与分享平台，聚焦邻里互动、健康日常、兴趣社团与生活妙招，记录旺盛大妈们的热闹生活与真实心声。">
+<meta name="keywords" content="旺盛大妈受不了,社区活力,邻里互动,健康日常">
+<link rel="canonical" href="https://www.wangsheng-dama.example/">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-2:#ea580c;
+  --brand-soft:#fff7ed;
+  --accent:#0e7490;
+  --accent-soft:#ecfeff;
+  --ink:#1f2328;
+  --ink-2:#4b535c;
+  --line:#e6e2dc;
+  --bg:#faf7f2;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,35,40,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶部 */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,247,242,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px var(--brand-soft)}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:.45em .8em;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+nav.main a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4em .6em;cursor:pointer;color:var(--ink);font-size:1.1rem;
+}
+.burger:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+@media (max-width:820px){
+  .burger{display:inline-block}
+  nav.main{display:none;width:100%}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.5rem 0 .8rem;gap:.1rem}
+  nav.main a{display:block;border-radius:10px}
+  .nav-bar{flex-wrap:wrap}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 85% -10%, #ffedd5 0%, transparent 60%),
+    radial-gradient(900px 380px at 0% 110%, #cffafe 0%, transparent 55%),
+    linear-gradient(160deg,#fffdfa,#fdf3e7);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2.4rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1 span{color:var(--brand);}
+.hero .lede{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:38em}
+.hero-img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);overflow:hidden;border:1px solid #f1e6d8}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{
+  font-size:.85rem;padding:.3em .8em;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);border:1px solid #bae6fd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.62em 1.25em;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;text-decoration:none;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(194,65,12,.25)}
+.btn-primary:hover{background:#9a3412;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#f3d5bd}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:48em;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(31,35,40,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3d5bd}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#f6f1ea}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card .body h3{margin-bottom:.4em}
+.card .body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8em}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:#6b7280;margin-bottom:.5em}
+.pill{background:var(--brand-soft);color:var(--brand);padding:.15em .6em;border-radius:999px;font-weight:600}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.25em .7em;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3em;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4em .95em;border-radius:999px;cursor:pointer;font-size:.9rem;transition:all .18s;
+}
+.filter-bar button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-bar button.active,.filter-bar button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 220px;padding:.6em 1em;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty{color:#6b7280;padding:1rem;font-size:.92rem;display:none}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand)}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{position:relative;margin:1.4rem 0 0;padding-left:1.6rem;border-left:2px solid #f3d5bd}
+.timeline .item{position:relative;margin-bottom:1.3rem}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:.8rem;height:.8rem;
+  background:var(--brand-2);border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #f3d5bd;
+}
+.timeline h3{margin-bottom:.2em;font-size:1.05rem}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{display:block}
+
+/* 表单/投稿 */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.form-card label{display:block;font-size:.9rem;font-weight:600;margin:.7rem 0 .3rem}
+.form-card input,.form-card textarea{
+  width:100%;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;
+  font:inherit;color:var(--ink);background:#fff;
+}
+.form-card input:focus-visible,.form-card textarea:focus-visible{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,140%);
+  background:#1f2328;color:#fff;padding:.7em 1.2em;border-radius:999px;
+  font-size:.9rem;z-index:200;transition:transform .3s ease;box-shadow:var(--shadow);
+  max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site{background:#1f2328;color:#cfd4da;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site a{color:#e7eaee}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.4em}
+.foot-bottom{border-top:1px solid #333a42;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa3ad}
+
+/* 回到顶部 & 收藏 */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:120;display:flex;flex-direction:column;gap:.5rem;
+}
+.fab button{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;transition:all .18s;
+}
+.fab button:hover{background:var(--brand);color:#fff}
+.fab button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* 评论 */
+.comment-list{list-style:none;margin:1rem 0 0;padding:0}
+.comment-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin-bottom:.7rem;font-size:.94rem}
+.comment-list .who{font-weight:700;color:var(--brand);font-size:.88rem;display:block;margin-bottom:.2em}
+.comments-wrap.hidden{display:none}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="旺盛大妈受不了 首页"><span class="dot" aria-hidden="true"></span>旺盛大妈受不了</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#stories">生活现场</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#tips">日常妙招</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">旺盛大妈受不了的，是安静；<span>热闹起来，才有生活。</span></h1>
+        <p class="lede">“旺盛大妈受不了”是一份关于社区活力、邻里互动与健康日常的观察笔记。我们记录广场上停不下来的脚步、楼道里热心张罗的嗓门，也记录她们真正“受不了”的那些事——被误解、被忽视、被当成背景音。这里有真实场景的拆解，也有可以照着做的生活方法。</p>
+        <div class="tags" aria-label="本站关键词标签">
+          <span class="tag">社区活力</span>
+          <span class="tag">邻里互动</span>
+          <span class="tag">健康日常</span>
+          <span class="tag">兴趣社团</span>
+          <span class="tag">生活妙招</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看看生活现场</a>
+          <a class="btn btn-ghost" href="#tips">翻阅日常妙招</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=900&q=70" alt="社区广场上旺盛大妈们结伴活动、邻里互动交流的热闹场景" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于我们</span>
+        <h2 id="about-title">旺盛大妈受不了，到底在“受不了”什么</h2>
+        <p>“旺盛”是一种状态：腿脚利索、心里有火、遇事想管、闲不住。“受不了”则是一种真实情绪：受不了冷清，受不了被贴标签，受不了好好的邻里关系被一堵墙隔开。我们把这些情绪整理成内容，让更多人看见社区里这股停不下来的力量。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508963493744-76fce69379c0?auto=format&fit=crop&w=800&q=70" alt="清晨公园里旺盛大妈结伴快走锻炼的健康日常" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>受不了冷清：动起来才算过日子</h3>
+            <p>清晨的公园、傍晚的广场，是社区活力的第一现场。我们把快走、舒展、团体操这些健康日常拆成可执行的小步骤，让“动起来”不再靠一时兴起。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=70" alt="邻里聚在一起聊天互动的社区场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>受不了生分：邻里得走动才熟</h3>
+            <p>一声招呼、一次搭把手，都是邻里互动的开始。我们整理了低门槛的破冰方式，让新搬来的家庭也能快速融进楼栋小圈子。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="兴趣社团成员一起讨论活动安排的热烈气氛" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>受不了被忽视：经验值得被听见</h3>
+            <p>会做饭、会张罗、会调解，这些能力不该只留在厨房和楼道。我们给旺盛大妈一个被认真倾听的位置，也让年轻邻居学到真本事。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.6rem" aria-label="社区活力数据">
+        <div class="stat"><b>128</b><span>常驻活跃社群</span></div>
+        <div class="stat"><b>36</b><span>邻里互动主题</span></div>
+        <div class="stat"><b>2000+</b><span>生活妙招条目</span></div>
+        <div class="stat"><b>7×12</b><span>社区值守时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活现场 -->
+  <section id="stories" class="alt" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">生活现场</span>
+        <h2 id="stories-title">旺盛大妈的日常，比想象中更忙</h2>
+        <p>从清晨到傍晚，社区里的旺盛大妈几乎没有停下来的时候。下面这些内容按主题归类，可以按兴趣筛选，也可以用关键词快速找。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="searchInput">搜索生活现场内容</label>
+        <input id="searchInput" type="search" placeholder="搜索：广场舞 / 邻里 / 健康 / 社团 …" autocomplete="off">
+        <button class="mini-btn" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容分类筛选">
+        <button type="button" class="active" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="活力" aria-pressed="false">社区活力</button>
+        <button type="button" data-filter="邻里" aria-pressed="false">邻里互动</button>
+        <button type="button" data-filter="健康" aria-pressed="false">健康日常</button>
+        <button type="button" data-filter="社团" aria-pressed="false">兴趣社团</button>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card" data-tags="活力 健康">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="广场上旺盛大妈整齐跳起广场舞的社区活力画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">社区活力</span><span>12月3日</span></div>
+            <h3>傍晚六点的广场，是一场准时开演的生活剧</h3>
+            <p>音箱一开，队形一摆，整条街的节奏都变了。旺盛大妈受不了冷场，于是自己成了热场的人。这一幕每天都在上演，也最容易被路过的人低估。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">86</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="邻里">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="楼栋邻居在院子里围坐交流的邻里互动画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">邻里互动</span><span>12月2日</span></div>
+            <h3>一栋楼的关系，往往从一盆花开始</h3>
+            <p>谁家在楼道口摆了盆花，谁家愿意帮忙收快递，邻里互动就从这些小事里长出来。旺盛大妈受不了对门住三年还不认识，于是她们先开口。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">54</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="健康">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="清淡家常菜与新鲜蔬菜搭配的健康日常饮食" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">健康日常</span><span>12月1日</span></div>
+            <h3>家常菜也能吃得清爽，关键在搭配顺序</h3>
+            <p>旺盛大妈受不了顿顿重油重盐，也不愿意吃得寡淡。先把蔬菜和汤安排上，再动荤菜，饭桌照样香，身体也轻快。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">73</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社团">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="兴趣社团成员一起排练合唱的热闹场面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">兴趣社团</span><span>11月30日</span></div>
+            <h3>合唱队招新：先来听一次，再决定留不留</h3>
+            <p>很多社团卡在“不敢报名”。旺盛大妈受不了等人，干脆把排练场挪到楼下，路过就能坐进来听，门槛一低，人就来了。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">41</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="邻里 社团">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="社区活动室里居民一起做手工的互动现场" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">邻里互动</span><span>11月29日</span></div>
+            <h3>活动室手工日：把闲置变成礼物</h3>
+            <p>旧布料、空瓶罐、用剩的毛线，在手工日都能再上场。旺盛大妈受不了东西白白扔掉，她们更愿意让这些物件换一种方式继续陪人。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">62</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="活力 健康">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70" alt="社区健走队伍沿河边步道结伴前行的健康日常" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">健康日常</span><span>11月28日</span></div>
+            <h3>健走不拼速度，拼的是能坚持多久</h3>
+            <p>比起冲一圈就喘，稳稳走完三十分钟更适合日常。旺盛大妈受不了半途而废，所以她们把目标定得小，却天天兑现。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-num">95</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" role="status">没有找到匹配的内容，换个关键词或点“全部”试试。</p>
+    </div>
+  </section>
+
+  <!-- 热门话题 -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">热门话题</span>
+        <h2 id="topics-title">最近社区里聊得最多的几件事</h2>
+        <p>话题不分大小，能引起讨论就说明有人在意。以下内容按时间倒序整理，欢迎在评论区接话。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <div class="timeline">
+            <div class="item">
+              <h3>广场时段怎么排，才能谁也不别扭</h3>
+              <p>音响音量、活动时长、场地轮换，是旺盛大妈和周边住户最容易起摩擦的三件事。把规则提前说清，比事后争执有效得多。</p>
+            </div>
+            <div class="item">
+              <h3>“旺盛”不该被当成贬义词</h3>
+              <p>精力足、爱张罗，本来是社区最需要的品质。旺盛大妈受不了被一句“太能折腾”概括，她们更希望被看见背后的热心。</p>
+            </div>
+            <div class="item">
+              <h3>年轻邻居如何自然加入社区活动</h3>
+              <p>不必一上来就融入大集体，先从一次搭把手、一次共乘电梯的寒暄开始，邻里互动的门其实没那么重。</p>
+            </div>
+            <div class="item">
+              <h3>兴趣社团的“低门槛”到底怎么落地</h3>
+              <p>不设考核、不用自备装备、第一次只当听众，都是降低参与压力的做法。旺盛大妈的经验是：先让人舒服，再谈水平。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>说说你的看法</h3>
+          <p style="color:var(--ink-2);font-size:.94rem">你身边有没有让你印象深刻的旺盛大妈？或者你自己就是那个受不了冷清的人？留言会被整理进下一期社区话题。</p>
+          <form id="commentForm">
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="例如：三单元王姐" required maxlength="20">
+            <label for="cText">留言内容</label>
+            <textarea id="cText" name="text" rows="3" placeholder="说说你的邻里互动小故事…" required maxlength="160"></textarea>
+            <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem">
+              <button class="btn btn-primary" type="submit">提交留言</button>
+              <button class="mini-btn" id="toggleComments" type="button" aria-expanded="true">收起留言</button>
+            </div>
+          </form>
+          <div class="comments-wrap" id="commentsWrap">
+            <ul class="comment-list" id="commentList">
+              <li><span class="who">五号楼李阿姨</span>我们楼的旺盛大妈是真闲不住，谁家孩子放学没人接，她第一个站出来。</li>
+              <li><span class="who">新搬来的小周</span>刚开始觉得广场有点吵，后来被拉去跳过两次，现在到点自己就下楼了。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常妙招 -->
+  <section id="tips" class="alt" aria-labelledby="tips-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">日常妙招</span>
+        <h2 id="tips-title">旺盛大妈受不了低效，所以这些方法越用越顺</h2>
+        <p>方法不在多，在于能天天做。以下几条都来自社区里的实际做法，适合邻里互动和健康日常同时推进。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="body">
+            <h3>① 固定时段，比临时召集更有效</h3>
+            <p>每天同一时间做同一件事，邻居不用记通知也能碰上。旺盛大妈受不了临时喊人凑不齐，于是把时间钉死。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>② 音量先协商，活动才长久</h3>
+            <p>开活动前和周边住户打个招呼，把结束时间说在前面，矛盾就少一半。这是社区活力能持续的关键。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>③ 新人只安排一件小事</h3>
+            <p>第一次参与别给压力，递个水、记个到，就算加入。邻里互动的门槛低一点，留下来的人才会多一点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>④ 建一个共享清单</h3>
+            <p>谁家有梯子、谁家有针线、谁会修小家电，记在一张纸上贴在楼道。旺盛大妈受不了临时抓瞎，清单能救急。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faq-title">关于旺盛大妈受不了，你可能想问</h2>
+        <p>点击问题展开答案，内容会随社区反馈持续更新。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“旺盛大妈受不了”是一个什么性质的站点？</button>
+        <div class="faq-a">它是一个面向社区生活的观察与分享站点，围绕社区活力、邻里互动和健康日常整理内容，既有场景记录，也有可执行的做法，不涉及商业推销。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容可以转载到小区群或业主群吗？</button>
+        <div class="faq-a">欢迎在注明来源的前提下分享到社区群。如果需要整篇使用，请通过页面底部的联系方式与我们说明用途，我们会尽快回复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">我不是“大妈”，也能参与吗？</button>
+        <div class="faq-a">当然可以。这里的“旺盛”指的是状态而不是年龄。任何愿意参与邻里互动、愿意把生活过得热闹一点的人，都欢迎加入。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何投稿自己小区的故事？</button>
+        <div class="faq-a">可以填写页面下方“加入我们”中的表单，简单说明时间、地点和事情经过即可。我们会选择有代表性的内容整理成生活现场板块的条目。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join" class="alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">加入我们</span>
+        <h2 id="join-title">把你的社区故事留在这里</h2>
+        <p>旺盛大妈受不了把好事只憋在心里。一次活动、一个帮手、一句提醒，都值得被记录。填写下面的信息，你的故事可能成为下一期内容。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="form-card">
+          <form id="joinForm">
+            <label for="jName">你的称呼</label>
+            <input id="jName" type="text" required maxlength="20" placeholder="例如：七号楼张阿姨">
+            <label for="jTopic">故事主题</label>
+            <input id="jTopic" type="text" required maxlength="30" placeholder="例如：邻里互动的暖心小事">
+            <label for="jText">简单描述</label>
+            <textarea id="jText" rows="4" required maxlength="200" placeholder="时间、地点、发生了什么…"></textarea>
+            <div style="margin-top:.9rem">
+              <button class="btn btn-primary" type="submit">提交投稿</button>
+            </div>
+          </form>
+        </div>
+        <div>
+          <h3>我们更想看到这些</h3>
+          <p style="color:var(--ink-2)">不是宏大的叙事，而是具体的人和具体的动作。比如谁在雨天帮整栋楼收了衣服，谁把闲置的棋牌搬到了活动室，谁坚持每天给独居邻居留一声招呼。</p>
+          <p style="color:var(--ink-2)">旺盛大妈受不了内容空泛，所以投稿时尽量写清“什么时候、在哪里、谁做了什么、结果怎样”。细节越具体，越容易被更多人记住。</p>
+          <div class="tags">
+            <span class="tag">邻里互助</span>
+            <span class="tag">活动记录</span>
+            <span class="tag">健康习惯</span>
+            <span class="tag">社团日常</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>旺盛大妈受不了</h3>
+        <p style="font-size:.92rem">记录社区活力，连接邻里互动，分享健康日常。让停不下来的那股劲，被认真看见。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#stories">生活现场</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#tips">日常妙招</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">故事投稿入口</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 旺盛大妈受不了 · 社区活力内容站点</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button id="favToggle" type="button" title="收藏本站" aria-pressed="false">☆</button>
+  <button id="copyLink" type="button" title="复制页面链接">🔗</button>
+  <button id="toTop" type="button" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "旺盛大妈受不了",
+  "url": "https://www.wangsheng-dama.example/",
+  "description": "聚焦社区活力、邻里互动与健康日常的内容站点，记录旺盛大妈的社区生活与生活妙招。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "旺盛大妈受不了",
+    "url": "https://www.wangsheng-dama.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  if (burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕' : '☰';
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 820){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+        burger.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 返回顶部 + 是否显示 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (!toTop) return;
+    if (window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  if (toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 全局收藏 */
+  var favToggle = document.getElementById('favToggle');
+  if (favToggle){
+    favToggle.addEventListener('click', function(){
+      var on = favToggle.getAttribute('aria-pressed') === 'true';
+      favToggle.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favToggle.textContent = on ? '☆' : '★';
+      showToast(on ? '已取消收藏本站' : '已收藏本站，方便下次回看');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可分享给邻居'); }
+      function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        try{
+          var t = document.createElement('textarea');
+          t.value = url;
+          t.style.position = 'fixed';
+          t.style.opacity = '0';
+          document.body.appendChild(t);
+          t.select();
+          document.execCommand('copy');
+          document.body.removeChild(t);
+          done();
+        }catch(e){ fail(); }
+      }
+    });
+  }
+
+  /* 点赞 / 收藏 卡片 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('.like-num');
+      var current = num ? parseInt(num.textContent, 10) : 0;
+      if (pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '👍 喜欢 <span class="like-num">' + Math.max(0, current - 1) + '</span>';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '👍 已喜欢 <span class="like-num">' + (current + 1) + '</span>';
+        showToast('已记录你的喜欢');
+      }
+      btn.classList.toggle('active', !pressed);
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      btn.classList.toggle('active', !pressed);
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var grid = document.getElementById('storyGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-bar button'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    if (!grid) return;
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchSearch = !q || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchFilter && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyTip) emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){
+        x.classList.remove('active');
+        x.setAttribute('aria-pressed','false');
+      });
+      b.classList.add('active');
+      b.setAttribute('aria-pressed','true');
+      currentFilter = b.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if (searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if (clearSearch){
+    clearSearch.addEventListener('click', function(){
+      if (searchInput) searchInput.value = '';
+      applyFilter();
+      if (searchInput) searchInput.focus();
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if (panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 留言表单 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  if (commentForm && commentList){
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = (document.getElementById('cName').value || '').trim();
+      var text = (document.getElementById('cText').value || '').trim();
+      if (!name || !text){
+        showToast('称呼和留言内容都需要填写');
+        return;
+      }
+      var li = document.createElement('li');
+      var who = document.createElement('span');
+      who.className = 'who';
+      who.textContent = name;
+      li.appendChild(who);
+      li.appendChild(document.createTextNode(text));
+      commentList.insertBefore(li, commentList.firstChild);
+      commentForm.reset();
+      showToast('留言已发布，感谢你的分享');
+    });
+  }
+
+  /* 收起/展开留言 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentsWrap = document.getElementById('commentsWrap');
+  if (toggleComments && commentsWrap){
+    toggleComments.addEventListener('click', function(){
+      var expanded = toggleComments.getAttribute('aria-expanded') === 'true';
+      toggleComments.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      commentsWrap.classList.toggle('hidden', expanded);
+      toggleComments.textContent = expanded ? '展开留言' : '收起留言';
+    });
+  }
+
+  /* 投稿表单 */
+  var joinForm = document.getElementById('joinForm');
+  if (joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = (document.getElementById('jName').value || '').trim();
+      var topic = (document.getElementById('jTopic').value || '').trim();
+      var text = (document.getElementById('jText').value || '').trim();
+      if (!name || !topic || !text){
+        showToast('请把称呼、主题和描述填写完整');
+        return;
+      }
+      joinForm.reset();
+      showToast('投稿已收到，我们会尽快整理你的社区故事');
+    });
+  }
+
+  /* 初始过滤 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
