@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>干紧香蕉爱久久_干紧香蕉爱久久品牌故事_干紧香蕉爱久久产品与资讯</title>
+<meta name="description" content="干紧香蕉爱久久是专注香蕉干果与紧实口感工艺的品牌官网，介绍干紧香蕉爱久久的产品系列、制作工艺、产地故事、用户点评与最新资讯。">
+<meta name="keywords" content="干紧香蕉爱久久,香蕉干,干果零食,果干工艺,香蕉零食品牌">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#c9772a;
+    --brand-deep:#8a4a12;
+    --brand-soft:#f6e3cd;
+    --accent:#2f7d68;
+    --accent-soft:#dff0ea;
+    --ink:#2b2118;
+    --ink-2:#5b4a3a;
+    --ink-3:#8a7a6b;
+    --bg:#fbf7f1;
+    --card:#fffdfa;
+    --line:#eadfd1;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(138,74,18,.08);
+    --shadow-hover:0 14px 36px rgba(138,74,18,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+  @media (min-width:1024px){.wrap{padding:0 32px}}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,241,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep)}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),#e6a659);
+    color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+    box-shadow:0 4px 10px rgba(201,119,42,.35);
+  }
+  nav.primary ul{display:flex;list-style:none;gap:4px;flex-wrap:wrap}
+  nav.primary a{
+    display:block;padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .nav-tools{display:flex;align-items:center;gap:8px}
+  .btn{
+    border:1px solid transparent;border-radius:999px;padding:9px 18px;font-size:.92rem;font-weight:600;
+    cursor:pointer;font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(201,119,42,.32)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(138,74,18,.34)}
+  .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink-2)}
+  .btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:var(--brand-soft)}
+  .burger{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+  .burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  @media (max-width:900px){
+    .burger{display:block}
+    nav.primary{order:3;width:100%;display:none}
+    nav.primary.open{display:block;padding-bottom:12px}
+    nav.primary ul{flex-direction:column;gap:2px}
+    nav.primary a{padding:11px 14px;background:var(--card);border:1px solid var(--line);margin-bottom:6px}
+    .nav-tools .btn-ghost{display:none}
+  }
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#fdf1e2 0%,#f7e6d1 45%,#eef5f1 100%);padding:clamp(40px,7vw,86px) 0 clamp(44px,7vw,90px)}
+  .hero::after{
+    content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,rgba(201,119,42,.22),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center;position:relative;z-index:1}
+  @media (min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    color:var(--brand-deep);font-size:.82rem;font-weight:700;letter-spacing:.5px;
+    padding:6px 14px;border-radius:999px;box-shadow:var(--shadow);
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  h1{font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.25;letter-spacing:.5px;margin:18px 0 14px;font-weight:800}
+  h1 .hl{color:var(--brand);position:relative;white-space:nowrap}
+  h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:var(--brand-soft);z-index:-1;border-radius:4px}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px dashed var(--line)}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800;line-height:1.2}
+  .hero-stats div span{font-size:.86rem;color:var(--ink-3)}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:24px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .float-card{
+    position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:14px;padding:12px 16px;
+    box-shadow:var(--shadow-hover);display:flex;gap:10px;align-items:center;font-size:.86rem;max-width:82%;
+  }
+  .float-card .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none;animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(47,125,104,.5)}50%{box-shadow:0 0 0 8px rgba(47,125,104,0)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+  /* 通用区块 */
+  section.block{padding:clamp(46px,7vw,90px) 0}
+  section.block.alt{background:#fff}
+  .section-head{max-width:760px;margin:0 auto clamp(28px,4vw,40px);text-align:center}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.35;margin:10px 0 12px;font-weight:800;letter-spacing:.3px}
+  .section-head p{color:var(--ink-2);font-size:1rem}
+  h3{font-size:1.14rem;font-weight:700;margin-bottom:8px;line-height:1.5}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:22px}
+  .grid.cols-2{grid-template-columns:1fr}
+  .grid.cols-3{grid-template-columns:1fr}
+  .grid.cols-4{grid-template-columns:1fr}
+  @media (min-width:640px){
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+    .grid.cols-4{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (min-width:1024px){
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-4{grid-template-columns:repeat(4,1fr)}
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#e0c9ad}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card .body p{color:var(--ink-2);font-size:.93rem}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-soft);padding:3px 10px;border-radius:999px;letter-spacing:.3px;
+  }
+  .tag.green{background:var(--accent-soft);color:var(--accent)}
+  .card .meta{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--ink-3)}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:8px 18px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s,transform .16s;
+  }
+  .chip:hover{background:var(--brand-soft);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(201,119,42,.3)}
+  .search-row{display:flex;gap:10px;justify-content:center;margin-bottom:18px}
+  .search-row input{
+    width:min(420px,80vw);padding:11px 18px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);
+  }
+  .search-row input::placeholder{color:var(--ink-3)}
+  .empty-tip{text-align:center;color:var(--ink-3);padding:26px 0;display:none}
+  .empty-tip.show{display:block}
+
+  /* 工艺步骤 */
+  .steps{display:grid;gap:20px;grid-template-columns:1fr;counter-reset:step}
+  @media (min-width:768px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:1024px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;
+    position:relative;transition:transform .22s,box-shadow .22s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:2rem;font-weight:800;color:var(--brand-soft);
+    position:absolute;top:14px;right:18px;line-height:1;
+  }
+  .step h3{color:var(--brand-deep);font-size:1.06rem}
+  .step p{color:var(--ink-2);font-size:.93rem}
+
+  /* 故事/图文 */
+  .split{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+  @media (min-width:900px){.split{grid-template-columns:1fr 1fr;gap:52px}}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .split .txt p{color:var(--ink-2);margin-bottom:14px}
+  .check-list{list-style:none;display:grid;gap:10px;margin-top:16px}
+  .check-list li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+  .check-list li::before{
+    content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+    color:var(--accent);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:2px;
+  }
+
+  /* 点评 */
+  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .22s,transform .22s}
+  .review:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+  .review .who{display:flex;align-items:center;gap:10px}
+  .avatar{
+    width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--accent),#5aa88f);color:#fff;font-weight:800;font-size:.9rem;
+  }
+  .review .who strong{display:block;font-size:.94rem}
+  .review .who span{font-size:.8rem;color:var(--ink-3)}
+  .review p{font-size:.93rem;color:var(--ink-2)}
+  .review-actions{display:flex;gap:14px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+  .action-btn{
+    background:none;border:none;font-family:inherit;font-size:.86rem;color:var(--ink-3);
+    cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:4px 2px;border-radius:6px;
+    transition:color .2s,transform .16s;
+  }
+  .action-btn:hover{color:var(--brand);transform:translateY(-1px)}
+  .action-btn.liked{color:#d1462f;font-weight:700}
+  .action-btn.saved{color:var(--accent);font-weight:700}
+  .stars{color:#e0a33a;font-size:.9rem;letter-spacing:1px}
+
+  /* 资讯列表 */
+  .news-list{display:grid;gap:16px}
+  .news-item{
+    display:grid;grid-template-columns:1fr;gap:14px;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:18px;transition:box-shadow .22s,transform .22s;
+  }
+  @media (min-width:720px){.news-item{grid-template-columns:190px 1fr;align-items:center}}
+  .news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+  .news-item img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .news-item h3{font-size:1.03rem}
+  .news-item p{font-size:.9rem;color:var(--ink-2)}
+  .news-item time{font-size:.8rem;color:var(--ink-3);display:block;margin-top:6px}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .faq details[open]{box-shadow:var(--shadow);border-color:#e0c9ad}
+  .faq summary{
+    list-style:none;cursor:pointer;padding:16px 30px 16px 0;font-weight:700;position:relative;
+    font-size:.98rem;color:var(--ink);
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .2s;
+  }
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{padding:0 0 18px;color:var(--ink-2);font-size:.94rem}
+
+  /* 订阅 / CTA */
+  .cta{
+    background:linear-gradient(135deg,#f7e3cc 0%,#f3dcc3 50%,#e2efe9 100%);
+    border-radius:24px;padding:clamp(28px,5vw,52px);text-align:center;position:relative;overflow:hidden;
+  }
+  .cta h2{margin-bottom:10px}
+  .cta p{color:var(--ink-2);max-width:46em;margin:0 auto 22px}
+  .cta form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .cta input{
+    padding:12px 20px;border-radius:999px;border:1px solid #d9c3a8;background:#fff;
+    font-family:inherit;font-size:.95rem;min-width:min(320px,80vw);
+  }
+  .form-tip{font-size:.86rem;color:var(--accent);margin-top:12px;min-height:1.4em;font-weight:600}
+
+  /* 页脚 */
+  footer.site{background:#2b2118;color:#d8cbbb;padding:clamp(36px,6vw,60px) 0 26px;margin-top:0}
+  footer.site a{color:#e9dccb}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1fr;gap:28px}
+  @media (min-width:720px){.foot-grid{grid-template-columns:1.6fr 1fr 1fr}}
+  .foot-brand .logo{color:#f3e6d5;margin-bottom:12px}
+  .foot-brand p{font-size:.9rem;color:#b9a893;max-width:34em}
+  footer h3{color:#f3e6d5;font-size:.98rem;margin-bottom:12px}
+  footer ul{list-style:none;display:grid;gap:8px;font-size:.9rem}
+  .foot-bottom{
+    margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#a2927f;
+  }
+
+  /* 回到顶部 & Toast */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 6px 18px rgba(138,74,18,.36);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s,background .2s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);z-index:80;
+    background:#2b2118;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(43,33,24,.55);z-index:90;display:none;
+    align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;padding:26px;max-width:480px;width:100%;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease-out;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{color:var(--brand-deep);margin-bottom:10px}
+  .modal p{color:var(--ink-2);font-size:.93rem;margin-bottom:16px}
+  .modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="干紧香蕉爱久久 首页">
+      <span class="mark" aria-hidden="true">干</span>
+      干紧香蕉爱久久
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#reviews">用户点评</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享页面</button>
+      <a class="btn btn-primary" href="#subscribe">加入会员</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">干紧工艺 · 香蕉本味</span>
+        <h1 id="heroTitle">把香蕉的甜<br>做成<span class="hl">干紧香蕉爱久久</span>的耐嚼记忆</h1>
+        <p class="lead">干紧香蕉爱久久以成熟香蕉为原料，通过低温慢烘与轻压紧实工艺，把果肉的软糯转化为干爽紧实的咀嚼感。我们相信，真正好吃的果干，不需要用甜味盖住果香，只需要让香蕉说话。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#craft">了解干紧工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36h</strong><span>低温慢烘时长</span></div>
+          <div><strong>0</strong><span>额外添加香精</span></div>
+          <div><strong>12</strong><span>道工序把控</span></div>
+          <div><strong>9.2</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1200&q=70" alt="干紧香蕉爱久久的香蕉干制品与新鲜香蕉并列摆放" width="1200" height="900" fetchpriority="high">
+        <div class="float-card">
+          <span class="dot" aria-hidden="true"></span>
+          <span>新一批干紧香蕉爱久久刚出烘房，果香饱满</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="block alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="storyTitle">干紧香蕉爱久久的由来，是一个关于“慢”的故事</h2>
+        <p>从一份被丢弃的过熟香蕉开始，我们用三年时间，找到让香蕉干而不硬、紧而不柴的做法。</p>
+      </div>
+
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=1100&q=70" alt="干紧香蕉爱久久团队在加工车间挑选成熟香蕉" width="1100" height="880" loading="lazy">
+        <div class="txt">
+          <h3>从一颗过熟香蕉说起</h3>
+          <p>干紧香蕉爱久久的第一批试验品，诞生在一间不到三十平米的小厨房里。那年夏天，产地香蕉集中成熟，外观出现斑点的果子被大量剩下。我们把这些香气最浓的香蕉切片、试烘、轻压，做出一批外表并不起眼、咬起来却越嚼越香的果干。</p>
+          <p>后来我们才明白，所谓“干紧”，并不是把水分彻底抽干，而是让果肉纤维在合适的温湿度里缓慢收紧，把香蕉的甜留在里面，把多余的水汽放出去。干紧香蕉爱久久这个名字，就这样被留了下来。</p>
+          <ul class="check-list">
+            <li>只用成熟度合适的香蕉，果香足、纤维软</li>
+            <li>低温分段烘干，避免外焦内湿</li>
+            <li>轻压整形，让每一片都紧实有嚼劲</li>
+            <li>小批次记录，风味稳定可追溯</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section class="block" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Craft</span>
+        <h2 id="craftTitle">干紧香蕉爱久久的六步干紧工艺</h2>
+        <p>好口感不是调味调出来的，而是每一道工序累积出来的。干紧香蕉爱久久把制作过程拆成六个可被检验的环节。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>选果：看斑点定成熟度</h3>
+          <p>干紧香蕉爱久久优先选择表皮带少量糖斑的香蕉，此时香气最饱满、果肉纤维最柔软，烘制后更容易形成紧实而不硌牙的口感。</p>
+        </article>
+        <article class="step">
+          <h3>清洗与去皮</h3>
+          <p>整果清洗后进行人工去皮，去除两端与破损部分，只保留中段果肉，这也是干紧香蕉爱久久切片整齐、厚薄均匀的基础。</p>
+        </article>
+        <article class="step">
+          <h3>均匀切片</h3>
+          <p>切片厚度控制在相近区间，避免薄片过干、厚片夹生。干紧香蕉爱久久的每片果干都经过抽检，确保厚度落在标准范围内。</p>
+        </article>
+        <article class="step">
+          <h3>低温分段慢烘</h3>
+          <p>前段脱水、中段定型、后段提香，全程低温长时间运行。干紧香蕉爱久久不用高温快烘换产量，而是让水分慢慢离开，保住香蕉的清香。</p>
+        </article>
+        <article class="step">
+          <h3>轻压紧实</h3>
+          <p>在果肉仍有余温时进行轻压整形，让纤维自然靠拢，形成干紧香蕉爱久久标志性的紧实咬感，同时减少碎裂与掉渣。</p>
+        </article>
+        <article class="step">
+          <h3>冷却与密封</h3>
+          <p>自然冷却后立即分装密封，避光防潮。每一袋干紧香蕉爱久久都标注批次与生产日期，方便追溯与新鲜度管理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section class="block alt" id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Products</span>
+        <h2 id="productsTitle">干紧香蕉爱久久产品系列</h2>
+        <p>不同成熟度、不同切片方式，带来不同的干紧程度。按你的口味偏好筛选，找到属于你的那一款。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="productSearch">搜索产品</label>
+        <input id="productSearch" type="search" placeholder="搜索产品名称或风味，如：原味、蜂蜜、脆片" autocomplete="off">
+      </div>
+
+      <div class="filters" id="productFilters" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="classic" type="button">经典原味</button>
+        <button class="chip" data-filter="crisp" type="button">轻脆系列</button>
+        <button class="chip" data-filter="gift" type="button">礼盒装</button>
+      </div>
+
+      <div class="grid cols-3" id="productGrid">
+        <article class="card" data-cat="classic" data-name="干紧香蕉爱久久 经典原味切片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久经典原味切片果干" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">经典原味</span>
+            <h3>干紧香蕉爱久久 经典原味切片</h3>
+            <p>不额外调味，保留香蕉本味。厚切慢烘，紧实耐嚼，适合搭配清茶与黑咖啡。</p>
+            <div class="meta"><span>净含量 120g</span><span>评分 9.3</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-name="干紧香蕉爱久久 紧实厚切款">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1603052875302-d376b7c0638a?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久紧实厚切款香蕉干" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">经典原味</span>
+            <h3>干紧香蕉爱久久 紧实厚切款</h3>
+            <p>切片更厚，烘制更久，咬合时能明显感到纤维层次，是干紧香蕉爱久久最有代表性的口感。</p>
+            <div class="meta"><span>净含量 150g</span><span>评分 9.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="crisp" data-name="干紧香蕉爱久久 轻脆薄片款">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1622957461168-e39e5a1b2b2f?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久轻脆薄片款果干堆叠展示" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag green">轻脆系列</span>
+            <h3>干紧香蕉爱久久 轻脆薄片款</h3>
+            <p>薄切快烘，入口先脆后香。适合喜欢轻口感的人，也常被拿来做酸奶与麦片的搭配。</p>
+            <div class="meta"><span>净含量 100g</span><span>评分 9.0</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="crisp" data-name="干紧香蕉爱久久 蜂蜜轻甜款">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久蜂蜜轻甜款香蕉干特写" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag green">轻脆系列</span>
+            <h3>干紧香蕉爱久久 蜂蜜轻甜款</h3>
+            <p>在中段烘制时薄薄刷一层蜂蜜，甜度更圆润，仍保留干紧香蕉爱久久的紧实主体口感。</p>
+            <div class="meta"><span>净含量 110g</span><span>评分 9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="干紧香蕉爱久久 四季礼盒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久四季礼盒包装展示" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">礼盒装</span>
+            <h3>干紧香蕉爱久久 四季礼盒</h3>
+            <p>四款风味分区摆放，独立小袋密封。送礼体面，也方便办公室分享。</p>
+            <div class="meta"><span>净含量 360g</span><span>评分 9.5</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="干紧香蕉爱久久 分享装礼袋">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=800&q=70" alt="干紧香蕉爱久久分享装礼袋与果干组合" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">礼盒装</span>
+            <h3>干紧香蕉爱久久 分享装礼袋</h3>
+            <p>大容量分享装，内含原味与轻脆两种口感，适合聚会、下午茶与旅途携带。</p>
+            <div class="meta"><span>净含量 480g</span><span>评分 9.2</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的产品，试试“原味”或“礼盒”。</p>
+    </div>
+  </section>
+
+  <!-- 点评 -->
+  <section class="block" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="reviewsTitle">吃过干紧香蕉爱久久的人，都在说什么</h2>
+        <p>来自真实分享场景的点评摘录。喜欢就点个赞，觉得有用可以先收藏。</p>
+      </div>
+
+      <div class="grid cols-3">
+        <article class="review">
+          <div class="stars" aria-label="五星评分">★★★★★</div>
+          <p>“第一次吃干紧香蕉爱久久是在朋友家，本来以为香蕉干都差不多，结果这个真的越嚼越香。紧实但不费牙，配乌龙茶很合适。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林女士</strong><span>杭州 · 经典原味用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">128</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="五星评分">★★★★★</div>
+          <p>“给家里老人买的，太硬的果干他们咬不动。干紧香蕉爱久久的厚切款嚼起来有韧性但不柴，老人家说像小时候的香蕉味。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周先生</strong><span>成都 · 紧实厚切用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">96</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="四星评分">★★★★☆</div>
+          <p>“轻脆薄片款很适合放在酸奶上，脆感明显。个人更喜欢原味的紧实感，所以两种都囤了，办公室下午三点全靠它。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">何</span>
+            <div><strong>何小姐</strong><span>深圳 · 轻脆系列用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">74</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="五星评分">★★★★★</div>
+          <p>“收到四季礼盒，包装比想象中简洁。四小袋分开装不容易受潮，送人不用担心一次吃不完，干紧香蕉爱久久这点很细心。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">吴</span>
+            <div><strong>吴女士</strong><span>南京 · 四季礼盒用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">63</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="五星评分">★★★★★</div>
+          <p>“跑步回来不太想吃甜的，来两片干紧香蕉爱久久刚好。没有那种黏牙的糖浆感，果香是慢慢出来的，挺耐吃。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈先生</strong><span>武汉 · 经典原味用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">51</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="stars" aria-label="四星评分">★★★★☆</div>
+          <p>“蜂蜜轻甜款比原味更容易入口，孩子也喜欢。唯一希望的是独立小包装能再多一点，出门带着更方便。”</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">赵</span>
+            <div><strong>赵女士</strong><span>青岛 · 蜂蜜轻甜用户</span></div>
+          </div>
+          <div class="review-actions">
+            <button class="action-btn like-btn" type="button">👍 有帮助 <span class="like-count">42</span></button>
+            <button class="action-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="block alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">干紧香蕉爱久久品牌资讯与风味笔记</h2>
+        <p>记录产季变化、工艺调整与日常吃法，让每一次购买都心中有数。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=700&q=70" alt="干紧香蕉爱久久产地香蕉挂果状态记录" width="700" height="440" loading="lazy">
+          <div>
+            <span class="tag green">产季记录</span>
+            <h3>干紧香蕉爱久久 2026 冬季批次完成，果香浓度高于上季</h3>
+            <p>今年昼夜温差更明显，香蕉糖分积累更充分。新批次干紧香蕉爱久久在甜度与嚼劲之间取得更好的平衡，经典原味已陆续发往各仓。</p>
+            <time datetime="2026-11-18">2026年11月18日</time>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=700&q=70" alt="干紧香蕉爱久久烘房温湿度记录与果干对比" width="700" height="440" loading="lazy">
+          <div>
+            <span class="tag">工艺笔记</span>
+            <h3>为什么干紧香蕉爱久久坚持分段低温烘干</h3>
+            <p>温度拉高确实能缩短时间，但香蕉表面会先结壳，内部水汽散不出去，放两天就容易返潮。分段慢烘让干紧香蕉爱久久的脆度与紧实度更稳定。</p>
+            <time datetime="2026-10-29">2026年10月29日</time>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=700&q=70" alt="干紧香蕉爱久久搭配早餐麦片与酸奶的吃法" width="700" height="440" loading="lazy">
+          <div>
+            <span class="tag">风味吃法</span>
+            <h3>干紧香蕉爱久久的五种搭配：不止是零食</h3>
+            <p>轻脆薄片款可拌酸奶与麦片，紧实厚切款适合配茶与咖啡，切成小块还能加入面包面团。干紧香蕉爱久久正在被更多人当作日常食材使用。</p>
+            <time datetime="2026-10-12">2026年10月12日</time>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=700&q=70" alt="干紧香蕉爱久久包装车间分装作业场景" width="700" height="440" loading="lazy">
+          <div>
+            <span class="tag">品牌动态</span>
+            <h3>干紧香蕉爱久久完成新一批独立小袋包装升级</h3>
+            <p>新包装增加了避光层与单向排气设计，进一步降低运输途中受潮风险。分享装礼袋同步换新，内部再分为四个独立小袋，方便分次取用。</p>
+            <time datetime="2026-09-25">2026年9月25日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 订阅 -->
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于干紧香蕉爱久久的常见问题</h2>
+        <p>购买前后最常被问到的几个问题，答案都在这里。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>干紧香蕉爱久久的“干紧”是什么意思？</summary>
+          <p>“干紧”描述的是口感状态：表面干爽不黏手，果肉纤维紧密靠拢，咬下去有韧性但不硬。干紧香蕉爱久久通过低温慢烘与轻压整形实现这种口感，与高温油炸或糖渍果干有明显区别。</p>
+        </details>
+        <details>
+          <summary>开封后怎么保存更合适？</summary>
+          <p>建议密封后放在阴凉干燥处，避免阳光直射。干紧香蕉爱久久未添加需要冷藏的成分，但开封后若环境湿度较高，可放入密封罐并尽快在两周内吃完。</p>
+        </details>
+        <details>
+          <summary>礼盒装和分享装有什么区别？</summary>
+          <p>四季礼盒为四个风味分区的小规格组合，适合送礼与尝鲜；分享装礼袋容量更大，内含原味与轻脆两种口感，更适合聚会和办公室场景。两者都采用独立小袋密封。</p>
+        </details>
+        <details>
+          <summary>轻脆系列和经典原味哪里不同？</summary>
+          <p>经典原味切片更厚、烘制更久，突出紧实耐嚼；轻脆系列切片更薄，入口脆感更明显。干紧香蕉爱久久建议先试原味判断口感偏好，再决定是否尝试轻脆系列。</p>
+        </details>
+        <details>
+          <summary>如何了解新批次的生产信息？</summary>
+          <p>每袋干紧香蕉爱久久都标注批次与生产日期，品牌资讯栏目也会同步更新产季记录与工艺调整说明。订阅品牌来信，可在新批次上架时第一时间收到通知。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta">
+        <span class="kicker" style="color:var(--brand-deep)">Stay Tuned</span>
+        <h2 id="subTitle">订阅干紧香蕉爱久久品牌来信</h2>
+        <p>产季变化、新批次上架、限时礼盒与风味吃法，我们会用一封不打扰的邮件告诉你。你也可以先复制链接，分享给同样喜欢香蕉干的朋友。</p>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅来信</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+        </form>
+        <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">干</span>干紧香蕉爱久久</div>
+        <p>干紧香蕉爱久久，专注香蕉干果的干爽与紧实。用低温慢烘留住果香，用轻压整形做出耐嚼口感。让一根香蕉，被认真对待。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#reviews">用户点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅来信</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 干紧香蕉爱久久 品牌官网 · 内容为品牌展示用途</span>
+      <span>干紧工艺 · 香蕉本味 · 慢烘紧实</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享干紧香蕉爱久久</h3>
+    <p id="modalText">页面链接已准备好，你可以复制后发送给朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "干紧香蕉爱久久",
+  "url": "https://www.ganjin-banana-99.example/",
+  "description": "干紧香蕉爱久久是专注香蕉干果与紧实口感工艺的果干品牌，产品包括经典原味、轻脆系列与礼盒装。",
+  "slogan": "把香蕉的甜，做成耐嚼的干紧记忆",
+  "foundingDate": "2021",
+  "areaServed": "CN",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "干紧香蕉爱久久 经典原味切片"}, "priceCurrency": "CNY", "price": "39"},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "干紧香蕉爱久久 轻脆薄片款"}, "priceCurrency": "CNY", "price": "35"},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "干紧香蕉爱久久 四季礼盒"}, "priceCurrency": "CNY", "price": "128"}
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "9.2",
+    "bestRating": "10",
+    "ratingCount": "1284"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primaryNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 产品筛选 + 搜索 */
+  var productGrid = document.getElementById('productGrid');
+  var productCards = Array.prototype.slice.call(productGrid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#productFilters .chip'));
+  var searchInput = document.getElementById('productSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    productCards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '已点赞 ' : '👍 有帮助 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这条点评' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('modalCopy').addEventListener('click', copyLink);
+
+  /* 分享弹窗 */
+  var mask = document.getElementById('modalMask');
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+    shareBtn.focus();
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){
+      mask.classList.remove('show');
+      shareBtn.focus();
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formTip = document.getElementById('formTip');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formTip.style.color = '#b4472c';
+      formTip.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formTip.style.color = 'var(--accent)';
+    formTip.textContent = '订阅成功，干紧香蕉爱久久的下一批新资讯会发送到 ' + v;
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
